@@ -1,0 +1,17 @@
+{
+  "name": "natural-japanese",
+  "owner": {
+    "name": "ssonoda-er"
+  },
+  "metadata": {
+    "description": "Skills for writing natural, concise Japanese without translationese or LLM-typical phrasing"
+  },
+  "plugins": [
+    {
+      "name": "natural-japanese",
+      "source": "./",
+      "description": "Natural Japanese prose, technical docs, and commit/PR messages without translationese or AI slop",
+      "version": "0.1.0"
+    }
+  ]
+}

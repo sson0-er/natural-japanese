@@ -1,0 +1,10 @@
+{
+  "name": "natural-japanese",
+  "description": "Natural Japanese prose, technical docs, and commit/PR messages without translationese or AI slop",
+  "version": "0.1.0",
+  "author": {
+    "name": "ssonoda-er"
+  },
+  "repository": "https://github.com/ssonoda-er/natural-japanese",
+  "keywords": ["japanese", "writing", "documentation", "git", "style"]
+}
