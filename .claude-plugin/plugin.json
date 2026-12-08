@@ -6,5 +6,6 @@
     "name": "sson0-er"
   },
   "repository": "https://github.com/sson0-er/natural-japanese",
+  "license": "MIT",
   "keywords": ["japanese", "writing", "documentation", "git", "style"]
 }
