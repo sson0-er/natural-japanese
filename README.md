@@ -7,7 +7,7 @@ Claude Code に自然で簡潔な日本語を書かせるための skill 集で�
 Claude Code で次を実行します。
 
 ```
-/plugin marketplace add ssonoda-er/natural-japanese
+/plugin marketplace add sson0-er/natural-japanese
 /plugin install natural-japanese@natural-japanese
 ```
 
