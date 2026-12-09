@@ -12,7 +12,7 @@ Apply the natural-japanese skill's phrasing rules as well.
 ## Language
 
 - If the repository's recent commits (`git log --oneline -20`) or a commitlint / CONTRIBUTING rule use English, write in English and follow that convention instead of this skill's Japanese format.
-- If the user's instructions (CLAUDE.md etc.) set a commit language, follow them.
+- If the user's instructions (CLAUDE.md, AGENTS.md, Kiro steering files, etc.) set a commit language, follow them.
 - Otherwise write in Japanese as below.
 
 ## Commit message

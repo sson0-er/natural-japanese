@@ -48,7 +48,7 @@ ln -s ~/src/natural-japanese/skills/* ~/.kiro/skills/
 
 どれも場面に応じてエージェントが自動で読み込みます。Claude Code で明示的に呼び出す場合は `/natural-japanese:git-pr-ja` の形です。
 
-`git-pr-ja` は、リポジトリの既存コミットや CLAUDE.md でコミットを英語で書くと決まっていれば、そちらに従います。
+`git-pr-ja` は、リポジトリの既存コミットや、CLAUDE.md・AGENTS.md・Kiro の steering ファイルなどの指示でコミットを英語で書くと決まっていれば、そちらに従います。
 
 ## 更新
 
