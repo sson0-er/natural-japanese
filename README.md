@@ -1,8 +1,10 @@
 # natural-japanese
 
-Claude Code が書く日本語から、英語の直訳調や LLM 特有の書き癖（中身のない形容詞、絵文字見出し、何でも箇条書きにする構成）を取り除く skill 集です。
+Claude Code や Kiro が書く日本語から、英語の直訳調や LLM 特有の書き癖（中身のない形容詞、絵文字見出し、何でも箇条書きにする構成）を取り除く skill 集です。
 
 ## インストール
+
+### Claude Code
 
 Claude Code で次を実行します。
 
@@ -10,6 +12,22 @@ Claude Code で次を実行します。
 /plugin marketplace add sson0-er/natural-japanese
 /plugin install natural-japanese@natural-japanese
 ```
+
+### Kiro IDE
+
+power として入れます。Powers パネルで **Add Custom Power** → **Import power from a repository URL** を選び、`https://github.com/sson0-er/natural-japanese` を入力して **Install** を押します。`main` ブランチの内容が入ります。
+
+### Kiro CLI
+
+Kiro CLI には GitHub から power を入れるコマンドがないため、clone した skill を `~/.kiro/skills/` にリンクします。clone 先は任意です。
+
+```sh
+git clone https://github.com/sson0-er/natural-japanese.git ~/src/natural-japanese
+mkdir -p ~/.kiro/skills
+ln -s ~/src/natural-japanese/skills/* ~/.kiro/skills/
+```
+
+デフォルトのエージェントは `~/.kiro/skills/` を自動で読み込みます。カスタムエージェントは skill を読み込まないので、エージェント設定の `resources` に `"skill://~/.kiro/skills/*/SKILL.md"` を追加してください。
 
 ## 変わること
 
@@ -28,15 +46,17 @@ Claude Code で次を実行します。
 | `tech-doc-ja` | README、設計書、API 仕様、社内 Wiki などの技術文書 |
 | `git-pr-ja` | 日本語のコミットメッセージ（Conventional Commits）と PR のタイトル・説明文 |
 
-どれも場面に応じて Claude が自動で読み込みます。明示的に呼び出す場合は `/natural-japanese:git-pr-ja` の形です。
+どれも場面に応じてエージェントが自動で読み込みます。Claude Code で明示的に呼び出す場合は `/natural-japanese:git-pr-ja` の形です。
 
 `git-pr-ja` は、リポジトリの既存コミットや CLAUDE.md でコミットを英語で書くと決まっていれば、そちらに従います。
 
 ## 更新
+
+Claude Code では次を実行し、再起動すると反映されます。
 
 ```
 /plugin marketplace update natural-japanese
 /plugin update natural-japanese@natural-japanese
 ```
 
-更新は Claude Code の再起動後に反映されます。
+Kiro CLI では clone したリポジトリで `git pull` します。skill が増えたときは `ln -s` をもう一度実行してください。既存のリンクについて `File exists` と出ますが、新しい skill のリンクは作られます。
